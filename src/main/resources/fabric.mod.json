@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "duckclient",
+	"version": "${version}",
+	"name": "Duck Client",
+	"description": "A clean PvP performance + QOL client. No hacks - just FPS, HUD, and combat quality-of-life tools.",
+	"authors": [
+		"TopIsHere"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/duckclient/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.duckclient.DuckClient"
+		],
+		"client": [
+			"com.duckclient.DuckClientClient"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"fabric-api": "*",
+		"minecraft": "~26.1",
+		"java": ">=25"
+	}
+}
